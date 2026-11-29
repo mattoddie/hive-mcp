@@ -10,7 +10,7 @@ export const NAME = "hive-mcp";
 export const GITHUB = `https://github.com/mattoddie/${NAME}`;
 // The landing page's meta description, and the summary at the top of /llms.txt.
 export const DESCRIPTION =
-  "An unofficial, open-source MCP server for Hive smart heating. Ask Claude and other AI assistants how warm the house is, and let them boost the heating, put the hot water on or set holiday mode when you allow it. Runs from Homebrew, in Docker or in Claude Desktop.";
+  "Unofficial, open-source Hive MCP server: ask Claude and other AI assistants how warm the house is, and let them boost heating or hot water when you allow it.";
 
 // The sidebar's order. Pages not listed here follow, in file order.
 const ORDER = ["", "getting-started", "clients", "configuration", "usage", "tools", "deployment", "security", "compatibility", "troubleshooting"];

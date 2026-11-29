@@ -41,6 +41,59 @@ for (const [file, slug] of wanted) {
   else console.warn(`sync-docs: warning: ${file} not found, skipping /docs/${slug ? `${slug}/` : ""}`);
 }
 
+/**
+ * Search-result text for the main pages, by slug. Without an entry, a page's
+ * description is its first paragraph, which often reads badly out of context.
+ * Keep descriptions under 160 characters and say what someone searching would
+ * want to find.
+ */
+const SEO = {
+  "": {
+    title: "hive-mcp documentation: the Hive MCP server",
+    description:
+      "Documentation for hive-mcp, the unofficial open-source MCP server for Hive smart heating: setup, MCP clients, configuration, every tool, security and fixes.",
+  },
+  "getting-started": {
+    title: "Getting started with the Hive MCP server | hive-mcp",
+    description:
+      "Set up hive-mcp, the Hive MCP server, in about ten minutes: install it with Homebrew or Docker, log in to Hive with a one-time SMS code and connect Claude.",
+  },
+  clients: {
+    title: "Connect Claude and other MCP clients to Hive | hive-mcp",
+    description:
+      "Connect hive-mcp to Claude Code, Claude Desktop, VS Code, Cursor or Codex, over Streamable HTTP or stdio, with Docker or the local binary.",
+  },
+  configuration: {
+    description:
+      "Every hive-mcp setting: Hive login and remembered devices, the write switch, audit log, caching, MCP transport, Docker secrets and choosing toolsets.",
+  },
+  usage: {
+    description:
+      "Example questions to ask about your Hive heating, the built-in prompts, how boosts, hot water, schedules and holiday mode work, and tips for good results.",
+  },
+  tools: {
+    title: "Hive MCP tool reference | hive-mcp",
+    description:
+      "Every hive-mcp tool and prompt with its arguments: login, home overview, heating and radiator valves, hot water, plugs, lights, sensors and the raw API.",
+  },
+  deployment: {
+    description:
+      "Run hive-mcp well: Docker Compose, the token volume, image tags and upgrades, building from source, TLS behind a reverse proxy, hardening and Homebrew.",
+  },
+  security: {
+    description:
+      "How hive-mcp keeps your Hive heating safe: read-only by default, the threat model, layers of protection, the token file, your Hive password and safe setups.",
+  },
+  compatibility: {
+    description:
+      "Hive devices that hive-mcp supports: thermostats, hot water, radiator valves, plugs, lights and sensors, plus discontinued products and the unofficial API.",
+  },
+  troubleshooting: {
+    description:
+      "Fix common hive-mcp problems: a restarting container, clients that can't connect, Hive login and SMS codes, expired logins, failed changes and missing tools.",
+  },
+};
+
 const ALERTS = {
   NOTE: "note",
   TIP: "tip",
@@ -110,11 +163,18 @@ function convert(file, slug) {
   const firstParagraph = md.split("\n\n").find((p) => p.trim() && !/^[#|<:`-]/.test(p.trim()));
   let description = firstParagraph ? plain(firstParagraph) : "";
   if (description.length > 160) description = `${description.slice(0, 157).replace(/\s+\S*$/, "")}…`;
+  const seo = SEO[slug] ?? {};
+  if (seo.description) {
+    if (seo.description.length > 160) throw new Error(`${file}: SEO description is over 160 characters`);
+    description = seo.description;
+  }
 
   const frontmatter = [
     "---",
     `title: ${JSON.stringify(title)}`,
     description && `description: ${JSON.stringify(description)}`,
+    // Starlight lets a page's own <title> replace the default "Title | hive-mcp".
+    seo.title && `head:\n  - tag: title\n    content: ${JSON.stringify(seo.title)}`,
     `editUrl: ${JSON.stringify(`${GITHUB}/edit/main/${file}`)}`,
     "---",
     `<!-- Generated from ${file} by scripts/sync-docs.mjs. Edit that file instead. -->`,
