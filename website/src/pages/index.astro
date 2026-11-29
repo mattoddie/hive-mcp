@@ -25,9 +25,9 @@ const examples = [
 
 const features = [
   {
-    icon: "🐳",
-    title: "Docker-first",
-    text: "A ~20 MB distroless image for amd64 and arm64. It runs as non-root on a read-only filesystem, and only the login volume is writable.",
+    icon: "📦",
+    title: "Install it your way",
+    text: "Homebrew on macOS or Linux, a ~20 MB distroless Docker image that runs as non-root on a read-only filesystem, or a one-click Claude Desktop bundle.",
   },
   {
     icon: "📱",
@@ -125,7 +125,7 @@ const brewConnectSnippet = `claude mcp add hive \\
         url: Astro.site?.href,
         codeRepository: GITHUB,
         license: "https://opensource.org/licenses/MIT",
-        runtimePlatform: "Docker",
+        runtimePlatform: ["macOS", "Linux", "Windows", "Docker"],
         author: { "@type": "Person", name: "Matt Oddie", url: "https://mattoddie.dev/" },
         isPartOf: { "@type": "WebSite", name: "MCP servers by Matt Oddie", url: "https://mcp.mattoddie.dev/" },
       })}
