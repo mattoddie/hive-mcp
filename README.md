@@ -17,6 +17,10 @@ An open-source [Model Context Protocol](https://modelcontextprotocol.io) server 
 
 [Quick start](#quick-start) · [Documentation](https://hive-mcp.mattoddie.dev/docs/) · [Tool reference](docs/tools.md) · [Contributing](CONTRIBUTING.md)
 
+<a href="https://www.youtube.com/watch?v=ESZEwxXg-rw"><img src="docs/assets/trailer.jpg" alt="Watch the hive-mcp trailer on YouTube (1:09)" width="640"></a>
+
+▶️ **[Watch the one-minute trailer](https://www.youtube.com/watch?v=ESZEwxXg-rw)**
+
 </div>
 
 ---
