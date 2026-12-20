@@ -6,6 +6,10 @@ For hive-mcp, the "public API" is the set of tool names, their arguments, the pr
 
 ## [Unreleased]
 
+### Changed
+
+- The website and docs moved to [mcp.mattoddie.dev/hive](https://mcp.mattoddie.dev/hive/), next to the other MCP servers. The old address, hive-mcp.mattoddie.dev, redirects there.
+
 ## [0.7.3] - 2026-12-12
 
 A patch release with Go 1.27.5's security fixes and an MCP Go SDK fix for integer arguments. hive-mcp still has 29 tools (12 read, 15 write and 2 login) and 5 prompts.

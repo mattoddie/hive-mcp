@@ -24,7 +24,7 @@ FROM gcr.io/distroless/static-debian13:nonroot@sha256:8ce6dd87e9823c5b48dcfb2c86
 LABEL org.opencontainers.image.title="hive-mcp" \
       org.opencontainers.image.description="Unofficial MCP server for Hive smart heating" \
       org.opencontainers.image.source="https://github.com/mattoddie/hive-mcp" \
-      org.opencontainers.image.documentation="https://hive-mcp.mattoddie.dev/docs/" \
+      org.opencontainers.image.documentation="https://mcp.mattoddie.dev/hive/docs/" \
       org.opencontainers.image.licenses="MIT" \
       io.modelcontextprotocol.server.name="io.github.mattoddie/hive-mcp"
 COPY --from=build /out/hive-mcp /hive-mcp

@@ -13,9 +13,9 @@ An open-source [Model Context Protocol](https://modelcontextprotocol.io) server 
 [![Container image](https://img.shields.io/badge/ghcr.io-mattoddie%2Fhive--mcp-2496ED?logo=docker&logoColor=white)](https://github.com/mattoddie/hive-mcp/pkgs/container/hive-mcp)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
-**[hive-mcp.mattoddie.dev](https://hive-mcp.mattoddie.dev)**
+**[mcp.mattoddie.dev/hive](https://mcp.mattoddie.dev/hive/)**
 
-[Quick start](#quick-start) · [Documentation](https://hive-mcp.mattoddie.dev/docs/) · [Tool reference](docs/tools.md) · [Contributing](CONTRIBUTING.md)
+[Quick start](#quick-start) · [Documentation](https://mcp.mattoddie.dev/hive/docs/) · [Tool reference](docs/tools.md) · [Contributing](CONTRIBUTING.md)
 
 <a href="https://www.youtube.com/watch?v=ESZEwxXg-rw"><img src="docs/assets/trailer.jpg" alt="Watch the hive-mcp trailer on YouTube (1:09)" width="640"></a>
 
@@ -132,7 +132,7 @@ See the **[tool reference](docs/tools.md)** for every tool and argument. Ready-m
 
 ## Documentation
 
-The docs are also published at **[hive-mcp.mattoddie.dev/docs](https://hive-mcp.mattoddie.dev/docs/)**, with search.
+The docs are also published at **[mcp.mattoddie.dev/hive/docs](https://mcp.mattoddie.dev/hive/docs/)**, with search.
 
 | | |
 |---|---|
