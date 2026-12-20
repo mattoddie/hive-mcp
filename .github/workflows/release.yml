@@ -259,7 +259,7 @@ jobs:
             echo
             echo "## Claude Desktop"
             echo
-            echo "Download the bundle for your computer and open it to install hive-mcp as a Claude Desktop extension. See [Claude Desktop](https://hive-mcp.mattoddie.dev/docs/clients/#claude-desktop) for the settings."
+            echo "Download the bundle for your computer and open it to install hive-mcp as a Claude Desktop extension. See [Claude Desktop](https://mcp.mattoddie.dev/hive/docs/clients/#claude-desktop) for the settings."
             echo
             echo "| Computer | Bundle |"
             echo "|---|---|"
@@ -271,7 +271,7 @@ jobs:
             echo
             echo "## Binaries"
             echo
-            echo "To run hive-mcp without Docker, download the archive for your platform. Each one holds the \`hive-mcp\` binary and the licence. See [Running without Docker](https://hive-mcp.mattoddie.dev/docs/deployment/#running-without-docker)."
+            echo "To run hive-mcp without Docker, download the archive for your platform. Each one holds the \`hive-mcp\` binary and the licence. See [Running without Docker](https://mcp.mattoddie.dev/hive/docs/deployment/#running-without-docker)."
             echo
             echo "| Platform | Archive |"
             echo "|---|---|"

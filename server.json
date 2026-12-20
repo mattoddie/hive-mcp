@@ -7,7 +7,7 @@
     "url": "https://github.com/mattoddie/hive-mcp",
     "source": "github"
   },
-  "websiteUrl": "https://hive-mcp.mattoddie.dev",
+  "websiteUrl": "https://mcp.mattoddie.dev/hive/",
   "version": "0.0.0-dev",
   "packages": [
     {

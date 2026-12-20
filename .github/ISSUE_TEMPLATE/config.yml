@@ -7,7 +7,7 @@ contact_links:
     url: https://github.com/mattoddie/hive-mcp/security/advisories/new
     about: Please report vulnerabilities privately, not as a public issue.
   - name: 📖 Documentation
-    url: https://hive-mcp.mattoddie.dev/docs/
+    url: https://mcp.mattoddie.dev/hive/docs/
     about: Setup, configuration, troubleshooting and the full tool reference.
   - name: 🏠 Problems with your Hive account or devices
     url: https://www.hivehome.com/support
