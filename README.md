@@ -147,6 +147,8 @@ The docs are also published at **[mcp.mattoddie.dev/hive/docs](https://mcp.matto
 | 🩹 [Troubleshooting](docs/troubleshooting.md) | Login and SMS problems, common errors and how to fix them |
 | 🛠️ [Development](docs/development.md) | Architecture, the mock Hive, adding a tool, testing |
 
+Building your own server? [Shipping an MCP server and getting it listed](https://mattoddie.dev/ai/shipping-an-mcp-server/) uses hive-mcp to show how one git tag publishes the Docker image, Claude Desktop bundles, binaries and MCP Registry entry.
+
 ## Contributing
 
 Contributions are very welcome, whether that's bug reports, notes on how Hive's API behaves, docs or new tools. Read the [contributing guide](CONTRIBUTING.md) to get started, and please follow the [code of conduct](CODE_OF_CONDUCT.md). To report a vulnerability, see the [security policy](SECURITY.md). Please don't open a public issue for one.
